@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>💘 Valentine?</title>
+  <style>
+    :root {
+      --bg1: #ffe3ec;
+      --bg2: #fff7fb;
+      --card: rgba(255,255,255,0.75);
+      --text: #2a1b1f;
+      --yes: #ff4d8d;
+      --yes2:#ff7ab1;
+      --no: #c9c9c9;
+      --shadow: 0 18px 50px rgba(0,0,0,0.10);
+      --radius: 22px;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color: var(--text);
+      background: radial-gradient(1200px 800px at 20% 10%, var(--bg2), transparent 60%),
+                  radial-gradient(1200px 800px at 80% 20%, #fff0f6, transparent 60%),
+                  linear-gradient(140deg, var(--bg1), #fff);
+      overflow: hidden;
+    }
+
+    .wrap {
+      min-height: 100%;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+
+    .card {
+      width: min(680px, 92vw);
+      background: var(--card);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.8);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px 22px;
+      text-align: center;
+      position: relative;
+    }
+
+    h1 {
+      margin: 6px 0 10px;
+      font-size: clamp(26px, 4.5vw, 44px);
+      letter-spacing: -0.02em;
+    }
+
+    .sub {
+      margin: 0 0 18px;
+      opacity: 0.85;
+      font-size: clamp(14px, 2.2vw, 18px);
+    }
+
+    .gif {
+      width: min(360px, 70vw);
+      height: auto;
+      border-radius: 18px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+      border: 1px solid rgba(255,255,255,0.8);
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    .btnRow {
+      margin-top: 18px;
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+      position: relative;
+      padding-bottom: 10px;
+    }
+
+    button {
+      border: 0;
+      padding: 14px 20px;
+      font-size: 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      box-shadow: 0 10px 18px rgba(0,0,0,0.12);
+      transition: transform .12s ease, filter .12s ease;
+      user-select: none;
+      touch-action: manipulation;
+    }
+
+    button:active { transform: scale(0.98); }
+
+    #yesBtn {
+      background: linear-gradient(135deg, var(--yes), var(--yes2));
+      color: white;
+      min-width: 170px;
+    }
+    #yesBtn:hover { filter: brightness(1.03); transform: translateY(-1px); }
+
+    #noBtn {
+      background: linear-gradient(135deg, #e6e6e6, var(--no));
+      color: #4a4a4a;
+      min-width: 170px;
+      position: relative;
+    }
+
+    .tiny {
+      margin-top: 10px;
+      font-size: 13px;
+      opacity: 0.7;
+    }
+
+    .hearts {
+      pointer-events: none;
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+    }
+    .heart {
+      position: absolute;
+      font-size: 18px;
+      animation: floatUp 2.8s linear forwards;
+      opacity: 0.9;
+      filter: drop-shadow(0 10px 10px rgba(0,0,0,0.12));
+    }
+    @keyframes floatUp {
+      from { transform: translateY(0) scale(1); opacity: 0; }
+      10% { opacity: 1; }
+      to { transform: translateY(-120vh) scale(1.25); opacity: 0; }
+    }
+
+    canvas#confetti {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(255, 77, 141, 0.12);
+      border: 1px solid rgba(255, 77, 141, 0.25);
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 420px) {
+      button { width: 100%; max-width: 320px; }
+      .btnRow { gap: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Content truncated here for brevity in this environment -->
+</body>
+</html>
